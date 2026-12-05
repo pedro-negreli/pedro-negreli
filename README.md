@@ -9,9 +9,6 @@ Estudante de Análise e Desenvolvimento de Sistemas.
 - Linux
 - Banco de Dados
 
-## Projetos
-- Máquina de Vendas em C
-- PIM da faculdade
 
 ## Objetivo
 Evoluir em programação e construir projetos para meu portfólio.
